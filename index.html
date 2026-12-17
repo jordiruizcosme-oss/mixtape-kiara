@@ -198,11 +198,13 @@
       background: transparent;
       transition: opacity 0.7s ease;
     }
+
     .floral-curtain .bg {
       position: absolute; inset: 0; z-index: 0;
       background: radial-gradient(circle at 50% 45%, #f9dcd4 0%, #f0bfba 65%, #f4cfc4 100%);
       transition: opacity 1.4s ease;
     }
+
     .floral-curtain.active { display: block; }
     .floral-curtain.show { opacity: 1; }
     .floral-curtain.dissolve {
@@ -210,11 +212,13 @@
       filter: blur(12px);
       transition: opacity 2.4s ease, filter 2.4s ease;
     }
+
     .floral-curtain .wash {
       position: absolute; inset: 0; opacity: 0; z-index: 0;
       background: radial-gradient(circle at 50% 45%, rgba(251,230,222,.85), rgba(240,190,186,.7));
       transition: opacity 1.4s ease;
     }
+
     .floral-curtain.washed .wash { opacity: 1; }
     .floral-curtain.falling .bg,
     .floral-curtain.falling .wash { opacity: 0; }
@@ -224,6 +228,7 @@
       filter: drop-shadow(0 8px 12px rgba(150, 60, 70, .28));
       animation: sway 5s ease-in-out infinite alternate;
     }
+
     @keyframes sway { from { transform: rotate(-6deg) scale(1); } to { transform: rotate(6deg) scale(1.04); } }
 
     .main-scene {
@@ -989,6 +994,7 @@
       box-shadow: inset 0 1px 2px rgba(0,0,0,0.42), 0 1px 1px rgba(255,255,255,0.6);
       z-index: 6;
     }
+
     .screw::before, .screw::after {
       content: "";
       position: absolute;
@@ -997,6 +1003,7 @@
       top: 50%;
       transform: translate(-50%, -50%) rotate(28deg);
     }
+
     .screw::before { width: 8px; height: 1.5px; }
     .screw::after { width: 1.5px; height: 8px; }
     .screw.tl { top: 8px; left: 8px; }
@@ -1121,6 +1128,7 @@
       height: 100%;
       background: #3a241d;
     }
+
     .tape-center-slot::before { border-radius: 0 19px 19px 0; }
     .tape-center-slot::after { border-radius: 19px 0 0 19px; }
 
@@ -1353,58 +1361,47 @@
   </style>
 </head>
 <body>
-
   <section id="scene-envelope" class="scene envelope-scene active">
     <svg class="hanging-hearts-bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true">
       <path d="M-40 10 C220 150, 540 170, 860 55 C1120 -35, 1310 60, 1480 120" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.8"/>
       <path d="M-40 125 C260 215, 620 195, 960 95 C1210 25, 1340 135, 1480 165" stroke="#ffffff" stroke-opacity="0.62" stroke-width="1.6" stroke-dasharray="6 6"/>
       <path d="M-40 62 C310 110, 680 135, 1080 42 C1260 2, 1375 88, 1480 112" stroke="#ffeef6" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="2 5"/>
-
       <g class="sway-heart" style="transform-origin: 120px 68px;">
         <line x1="120" y1="68" x2="120" y2="430" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.5"/>
         <path d="M120 468 C120 468 94 450 94 433 C94 424 101 418 109 418 C114 418 118 421 120 425 C122 421 126 418 131 418 C139 418 146 424 146 433 C146 450 120 468 120 468 Z" fill="#ffffff" fill-opacity="0.8"/>
       </g>
-
       <g class="sway-heart" style="transform-origin: 215px 96px;">
         <line x1="215" y1="96" x2="215" y2="215" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.2"/>
         <path d="M215 236 C215 236 201 226 201 217 C201 212 205 209 209 209 C212 209 214 211 215 213 C216 211 218 209 221 209 C225 209 229 212 229 217 C229 226 215 236 215 236 Z" fill="#ffd9ea" fill-opacity="0.72"/>
       </g>
-
       <g class="sway-heart" style="transform-origin: 290px 158px;">
         <line x1="290" y1="158" x2="290" y2="305" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="3 4"/>
         <path d="M290 336 C290 336 270 322 270 309 C270 302 275 297 281 297 C285 297 288 299 290 302 C292 299 295 297 299 297 C305 297 310 302 310 309 C310 322 290 336 290 336 Z" fill="#f7dce8" fill-opacity="0.78"/>
       </g>
-
       <g class="sway-heart" style="transform-origin: 510px 142px;">
         <line x1="510" y1="142" x2="510" y2="555" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.5"/>
         <path d="M510 592 C510 592 486 575 486 559 C486 550 493 544 500 544 C505 544 508 547 510 550 C512 547 515 544 520 544 C527 544 534 550 534 559 C534 575 510 592 510 592 Z" fill="#f7dce8" fill-opacity="0.74"/>
       </g>
-
       <g class="sway-heart" style="transform-origin: 760px 85px;">
         <line x1="760" y1="85" x2="760" y2="375" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="3 4"/>
         <path d="M760 404 C760 404 742 391 742 379 C742 372 747 368 752 368 C756 368 758 370 760 373 C762 370 764 368 768 368 C773 368 778 372 778 379 C778 391 760 404 760 404 Z" fill="#ffffff" fill-opacity="0.86"/>
       </g>
-
       <g class="sway-heart" style="transform-origin: 915px 105px;">
         <line x1="915" y1="105" x2="915" y2="235" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 4"/>
         <path d="M915 256 C915 256 901 246 901 237 C901 232 905 229 909 229 C912 229 914 231 915 233 C916 231 918 229 921 229 C925 229 929 232 929 237 C929 246 915 256 915 256 Z" fill="#f6d8eb" fill-opacity="0.74"/>
       </g>
-
       <g class="sway-heart" style="transform-origin: 1030px 72px;">
         <line x1="1030" y1="72" x2="1030" y2="335" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.5"/>
         <path d="M1030 370 C1030 370 1006 353 1006 337 C1006 328 1013 322 1020 322 C1025 322 1028 325 1030 328 C1032 325 1035 322 1040 322 C1047 322 1054 328 1054 337 C1054 353 1030 370 1030 370 Z" fill="#f3d4e4" fill-opacity="0.8"/>
       </g>
-
       <g class="sway-heart" style="transform-origin: 1245px 78px;">
         <line x1="1245" y1="78" x2="1245" y2="485" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="3 4"/>
         <path d="M1245 514 C1245 514 1227 501 1227 489 C1227 482 1232 478 1237 478 C1241 478 1243 480 1245 483 C1247 480 1249 478 1253 478 C1258 478 1263 482 1263 489 C1263 501 1245 514 1245 514 Z" fill="#f7dce8" fill-opacity="0.75"/>
       </g>
-
       <g class="sway-heart" style="transform-origin: 1355px 128px;">
         <line x1="1355" y1="128" x2="1355" y2="620" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.5"/>
         <path d="M1355 654 C1355 654 1334 639 1334 625 C1334 617 1340 612 1346 612 C1350 612 1353 614 1355 617 C1357 614 1360 612 1364 612 C1370 612 1376 617 1376 625 C1376 639 1355 654 1355 654 Z" fill="#ffffff" fill-opacity="0.86"/>
       </g>
-
       <path class="bg-sparkle" style="transform-origin: 185px 620px;" d="M185 606 L188 617 L199 620 L188 623 L185 634 L182 623 L171 620 L182 617 Z" fill="#ffffff"/>
       <path class="bg-sparkle" style="transform-origin: 390px 260px;" d="M390 250 L392 258 L400 260 L392 262 L390 270 L388 262 L380 260 L388 258 Z" fill="#fff4fa"/>
       <path class="bg-sparkle" style="transform-origin: 1135px 565px;" d="M1135 552 L1138 562 L1148 565 L1138 568 L1135 578 L1132 568 L1122 565 L1132 562 Z" fill="#ffffff"/>
@@ -1433,16 +1430,13 @@
             <path d="M6 6 L354 6 L186 132 Q180 136 174 132 Z" />
           </clipPath>
         </defs>
-
         <rect x="6" y="6" width="348" height="212" rx="10" fill="url(#parchmentBase)" stroke="#cfa7be" stroke-width="1.3" />
         <ellipse cx="78" cy="66" rx="64" ry="42" fill="#e5bfd4" opacity="0.24" />
         <ellipse cx="288" cy="152" rx="66" ry="48" fill="#d8adc6" opacity="0.26" />
         <ellipse cx="195" cy="186" rx="92" ry="30" fill="#dfc0d2" opacity="0.2" />
-
         <path d="M6 6 L166 118 L6 218 Z" fill="#f7e6ef" opacity="0.72" />
         <path d="M354 6 L194 118 L354 218 Z" fill="#edd3e2" opacity="0.68" />
         <path d="M6 218 L180 106 L354 218 Z" fill="#fbf0f5" stroke="#d2aec3" stroke-width="1" />
-
         <g class="flap-group">
           <path d="M6 6 L354 6 L186 132 Q180 136 174 132 Z" fill="url(#flapParchment)" stroke="#cfa7be" stroke-width="1.15" />
           <g clip-path="url(#flapClip)">
@@ -1456,7 +1450,6 @@
             />
           </g>
         </g>
-
         <g class="wax-seal-group">
           <g transform="translate(180 128) scale(0.84) translate(-180 -128)">
             <path
@@ -1470,13 +1463,13 @@
         </g>
       </svg>
     </div>
+
     <p class="envelope-hint">Tap to open</p>
   </section>
 
   <div id="floral-curtain" class="floral-curtain"><div class="bg"></div><div class="wash"></div></div>
 
   <main id="scene-main" class="main-scene">
-
     <div class="room-split-bg" aria-hidden="true">
       <div class="room-half left"></div>
       <div class="room-half right"></div>
@@ -1507,11 +1500,9 @@
             <polyline points="5.5 9.5 6.5 9.5 6.5 10.5" />
           </svg>
         </button>
-
         <div class="drawer-letter-tag">CARTA</div>
         <div class="drawer-letter-heading">Una carta para ti</div>
         <div class="drawer-letter-preview">Lo mejor que eh echo este año es enamorarme de ti...</div>
-
         <div class="drawer-letter-collapsible">
           <div class="drawer-letter-inner">
             <div class="drawer-letter-body">
@@ -1601,7 +1592,6 @@
 
         <div class="mini-controls-row">
           <button type="button" id="mini-prev-track-btn" class="mini-step-btn" title="Canción anterior">⏮</button>
-
           <button type="button" id="mini-rewind-10-btn" class="mini-seek-arc-btn" title="Retroceder 10s" aria-label="Retroceder 10 segundos">
             <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M7.5 8.5A8.5 8.5 0 1 1 5.5 14" />
@@ -1609,9 +1599,7 @@
               <text x="14" y="17.2" text-anchor="middle" fill="currentColor" stroke="none" font-size="7.6" font-weight="700" font-family="Inter, sans-serif">10</text>
             </svg>
           </button>
-
           <button type="button" id="mini-play-btn" class="mini-play-btn" title="Reproducir o pausar">▶</button>
-
           <button type="button" id="mini-forward-10-btn" class="mini-seek-arc-btn" title="Adelantar 10s" aria-label="Adelantar 10 segundos">
             <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M20.5 8.5A8.5 8.5 0 1 0 22.5 14" />
@@ -1619,7 +1607,6 @@
               <text x="14" y="17.2" text-anchor="middle" fill="currentColor" stroke="none" font-size="7.6" font-weight="700" font-family="Inter, sans-serif">10</text>
             </svg>
           </button>
-
           <button type="button" id="mini-next-track-btn" class="mini-step-btn" title="Siguiente canción">⏭</button>
         </div>
       </div>
@@ -1661,16 +1648,13 @@
               <ellipse cx="30" cy="82" rx="8" ry="3.2" transform="rotate(30 30 82)" fill="#859673"/>
               <ellipse cx="16" cy="64" rx="7" ry="3" transform="rotate(-32 16 64)" fill="#859673"/>
               <ellipse cx="31" cy="52" rx="7" ry="3" transform="rotate(28 31 52)" fill="#859673"/>
-
               <path d="M54 68 Q58 36 68 12" stroke="#6f7e5e" stroke-width="1.4" stroke-linecap="round"/>
               <ellipse cx="49" cy="52" rx="7" ry="2.8" transform="rotate(-32 49 52)" fill="#8d9e7b"/>
               <ellipse cx="66" cy="42" rx="7" ry="2.8" transform="rotate(30 66 42)" fill="#8d9e7b"/>
               <ellipse cx="54" cy="28" rx="6.5" ry="2.6" transform="rotate(-28 54 28)" fill="#8d9e7b"/>
-
               <path d="M98 46 Q94 24 88 8" stroke="#7a8969" stroke-width="1.3" stroke-linecap="round"/>
               <ellipse cx="89" cy="30" rx="6" ry="2.5" transform="rotate(-35 89 30)" fill="#96a684"/>
               <ellipse cx="103" cy="22" rx="6" ry="2.5" transform="rotate(30 103 22)" fill="#96a684"/>
-
               <path d="M52 152 Q62 126 74 108" stroke="#6f7e5e" stroke-width="1.4" stroke-linecap="round"/>
               <ellipse cx="52" cy="136" rx="7" ry="2.8" transform="rotate(-35 52 136)" fill="#859673"/>
               <ellipse cx="69" cy="130" rx="7" ry="2.8" transform="rotate(25 69 130)" fill="#859673"/>
@@ -1682,16 +1666,13 @@
               <ellipse cx="387" cy="80" rx="8" ry="3.2" transform="rotate(-30 387 80)" fill="#859673"/>
               <ellipse cx="401" cy="62" rx="7" ry="3" transform="rotate(32 401 62)" fill="#859673"/>
               <ellipse cx="385" cy="50" rx="7" ry="3" transform="rotate(-28 385 50)" fill="#859673"/>
-
               <path d="M364 68 Q360 36 350 12" stroke="#6f7e5e" stroke-width="1.4" stroke-linecap="round"/>
               <ellipse cx="369" cy="52" rx="7" ry="2.8" transform="rotate(32 369 52)" fill="#8d9e7b"/>
               <ellipse cx="352" cy="42" rx="7" ry="2.8" transform="rotate(-30 352 42)" fill="#8d9e7b"/>
               <ellipse cx="364" cy="28" rx="6.5" ry="2.6" transform="rotate(28 364 28)" fill="#8d9e7b"/>
-
               <path d="M320 46 Q324 24 330 8" stroke="#7a8969" stroke-width="1.3" stroke-linecap="round"/>
               <ellipse cx="329" cy="30" rx="6" ry="2.5" transform="rotate(35 329 30)" fill="#96a684"/>
               <ellipse cx="315" cy="22" rx="6" ry="2.5" transform="rotate(-30 315 22)" fill="#96a684"/>
-
               <path d="M366 152 Q356 126 344 108" stroke="#6f7e5e" stroke-width="1.4" stroke-linecap="round"/>
               <ellipse cx="366" cy="136" rx="7" ry="2.8" transform="rotate(35 366 136)" fill="#859673"/>
               <ellipse cx="349" cy="130" rx="7" ry="2.8" transform="rotate(-25 349 130)" fill="#859673"/>
@@ -1886,17 +1867,17 @@
             <div class="track-info">
               <span class="track-num">08</span>
               <div>
-                <div class="track-name">Con Los Dos En La Cabeza</div>
-                <div class="track-artist">Pedro Guerra, Cruzzi</div>
+                <div class="track-name">THANK YOU 4 LOVIN' ME</div>
+                <div class="track-artist">Paul Partohap</div>
               </div>
             </div>
             <button
               type="button"
               class="track-btn"
               data-track="08"
-              data-yt-id="O9825iugYPM"
-              data-title="Con Los Dos En La Cabeza"
-              data-artist="Pedro Guerra, Cruzzi"
+              data-yt-id="Ul5IgSzGbWs"
+              data-title="THANK YOU 4 LOVIN' ME"
+              data-artist="Paul Partohap"
             >▶</button>
           </div>
 
@@ -2036,7 +2017,6 @@
       const voicePlayBtn = document.getElementById("voice-play-btn");
       const voiceTimer = document.getElementById("voice-timer");
       const voiceAudio = document.getElementById("voice-audio");
-
       const bouquetDisplayImg = document.getElementById("bouquet-display-img");
       const bouquetTitleLabel = document.getElementById("bouquet-title-label");
       const bouquetCounterLabel = document.getElementById("bouquet-counter-label");
@@ -2049,7 +2029,6 @@
         <line x1="13.5" y1="2.5" x2="9.5" y2="6.5" />
         <line x1="2.5" y1="13.5" x2="6.5" y2="9.5" />
       `;
-
       const EXPAND_SVG = `
         <polyline points="9.5 6.5 13.5 2.5" />
         <polyline points="6.5 9.5 2.5 13.5" />
@@ -2083,7 +2062,7 @@
       const COVER_SNOW_FLOWER = "flores/052f4a5c2adbc97624e8fdbae7ab7080.jpg";
       const COVER_BRUNO = "flores/ce63c2f4-26cd-4792-a586-d16746971dcd.png";
       const COVER_DANNY_OCEAN = "flores/f501b49b-7f20-4281-9661-c530e765826e.png";
-      const COVER_CON_LOS_DOS = "flores/fd12aa77-1168-44b0-accd-756343558dcd.png";
+      const COVER_THANK_YOU = "flores/thank-you-4-lovin-me.jpg";
       const COVER_VACATIONS = "flores/30129e95-4785-4895-89b0-e5e1b4d3a6f0.png";
       const COVER_MORAT = "flores/b50f3f9b-91f1-4041-99e0-432fb018d1f6.png";
       const COVER_CAMILO = "flores/0aafc7d4-380c-4fbf-b2ea-91e21b08c630.png";
@@ -2103,7 +2082,7 @@
         "05": COVER_BRUNO,
         "06": COVER_BRUNO,
         "07": COVER_DANNY_OCEAN,
-        "08": COVER_CON_LOS_DOS,
+        "08": COVER_THANK_YOU,
         "09": COVER_DANNY_OCEAN,
         "10": COVER_VACATIONS,
         "11": COVER_BRUNO,
@@ -2145,7 +2124,6 @@
       const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
       const FLOWER_COUNT = 29;
       const flowerSrc = (i) => `flores/${String(i).padStart(2, "0")}.webp`;
-
       for (let i = 1; i <= FLOWER_COUNT; i++) {
         const im = new Image();
         im.src = flowerSrc(i);
@@ -2177,12 +2155,10 @@
       });
 
       let currentBouquetIdx = 0;
-
       function renderBouquet(index) {
         const total = BOUQUETS.length;
         currentBouquetIdx = ((index % total) + total) % total;
         const src = BOUQUETS[currentBouquetIdx];
-
         if (bouquetDisplayImg) {
           bouquetDisplayImg.style.opacity = "0.35";
           bouquetDisplayImg.style.transform = "scale(0.95)";
@@ -2295,21 +2271,18 @@
         await sleep(500);
         openEnvelopeBtn.classList.add("lift-away");
         await sleep(450);
-
         sceneEnvelope.classList.add("opening");
         if (floralCurtain) {
           floralCurtain.classList.add("active");
           requestAnimationFrame(() => requestAnimationFrame(() => floralCurtain.classList.add("show")));
           bloomFlowers();
         }
-
         await sleep(3300);
         if (floralCurtain) floralCurtain.classList.add("washed");
         sceneEnvelope.classList.remove("active", "opening");
         sceneMain.classList.add("active");
         requestAnimationFrame(() => sceneMain.classList.add("visible"));
         window.scrollTo(0, 0);
-
         await sleep(900);
         fallFlowers();
         await sleep(3700);
@@ -2340,7 +2313,6 @@
       }
 
       let voicePlaying = false;
-
       function formatVoiceTime(sec) {
         if (!Number.isFinite(sec) || sec < 0) return "2:41";
         const total = Math.floor(sec);
@@ -2353,13 +2325,11 @@
         voiceAudio.addEventListener("loadedmetadata", () => {
           voiceTimer.textContent = formatVoiceTime(voiceAudio.duration);
         });
-
         voiceAudio.addEventListener("timeupdate", () => {
           if (voicePlaying) {
             voiceTimer.textContent = formatVoiceTime(voiceAudio.currentTime);
           }
         });
-
         voiceAudio.addEventListener("ended", () => {
           voicePlaying = false;
           if (voicePlayBtn) voicePlayBtn.textContent = "▶";
@@ -2397,7 +2367,6 @@
 
       const waveHeights = [7, 15, 9, 17, 11, 19, 8, 16, 10, 18, 12, 16, 8, 14, 10, 15, 7, 12, 8, 6];
       let waveBars = [];
-
       if (miniWaveform) {
         waveHeights.forEach((h, idx) => {
           const bar = document.createElement("span");
@@ -2413,7 +2382,6 @@
       let loadedTrackId = trackList[0]?.id || "01";
       let estimatedSeconds = 0;
       let fallbackDurationSeconds = 180;
-
       let ytPlayer = null;
       let pendingPlayTrack = null;
       let pendingAutoplay = false;
@@ -2497,7 +2465,6 @@
         fallbackDurationSeconds = 180;
         updateWaveProgressVisual(0);
         syncTrackMetadataUI(track, autoplay);
-
         if (ytPlayer && typeof ytPlayer.loadVideoById === "function" && typeof ytPlayer.cueVideoById === "function") {
           if (autoplay) {
             ytPlayer.loadVideoById(ytId, 0);
@@ -2594,7 +2561,6 @@
         const initialTrack = pendingPlayTrack || getTrackById(loadedTrackId);
         const shouldAuto = pendingPlayTrack ? pendingAutoplay : false;
         pendingPlayTrack = null;
-
         ytPlayer = new window.YT.Player("yt-player-host", {
           height: "162",
           width: "100%",
@@ -2775,3 +2741,4 @@
   </script>
 </body>
 </html>
+
